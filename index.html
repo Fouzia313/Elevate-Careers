@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Compass – Your Smart Career Partner</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fdfdfd;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+    .btn {
+      background: white;
+      color: #2575fc;
+      padding: 14px 35px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 30px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #2575fc;
+      color: white;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 70px auto;
+      padding: 0 25px;
+    }
+    h2 {
+      color: #2575fc;
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 25px;
+    }
+    p.center {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 30px;
+      line-height: 1.6;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      color: #6a11cb;
+    }
+
+    .video-section {
+      text-align: center;
+      background: #f2f6ff;
+      padding: 60px 20px;
+      border-radius: 20px;
+    }
+    .video-section iframe {
+      width: 80%;
+      max-width: 700px;
+      height: 390px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .cta {
+      text-align: center;
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      color: white;
+      padding: 60px 20px;
+      border-radius: 30px;
+      margin-top: 70px;
+    }
+    .cta h2 {
+      color: white;
+      margin-bottom: 20px;
+    }
+    .cta a {
+      background: white;
+      color: #2575fc;
+      padding: 14px 40px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .cta a:hover {
+      background: #6a11cb;
+      color: white;
+    }
+
+    footer {
+      background: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+      margin-top: 60px;
+    }
+    footer a {
+      color: #73b4ff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Career Compass</h1>
+    <p>Your AI-powered guide to discover strengths, close skill gaps, and grow in the right career path.</p>
+    <a href="#features" class="btn">Explore Features</a>
+  </header>
+
+  <section id="about">
+    <h2>Why Career Compass?</h2>
+    <p class="center">
+      Career decisions shouldn’t be confusing. Our intelligent platform uses AI insights to help you discover your ideal career path, learn the right skills, and stay future-ready.
+    </p>
+  </section>
+
+  <section id="features">
+    <h2>Powerful Features for Your Growth</h2>
+    <div class="features">
+      <div class="card">
+        <h3>🧭 Personalized Career Map</h3>
+        <p>Get a roadmap designed just for you — based on your interests, strengths, and goals.</p>
+      </div>
+      <div class="card">
+        <h3>📊 Skill Gap Analysis</h3>
+        <p>Know exactly what skills you need to move toward your dream job — updated in real time.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 AI-Powered Learning Suggestions</h3>
+        <p>Receive course and certification recommendations that match your growth path.</p>
+      </div>
+      <div class="card">
+        <h3>💼 Job Readiness Tracker</h3>
+        <p>Track progress, build your portfolio, and measure readiness for your target roles.</p>
+      </div>
+      <div class="card">
+        <h3>📢 Industry Trends Dashboard</h3>
+        <p>Stay ahead with updates on in-demand skills, roles, and emerging opportunities.</p>
+      </div>
+      <div class="card">
+        <h3>🤝 Mentorship & Networking</h3>
+        <p>Connect with mentors and peers to gain insights, feedback, and real-world guidance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <h2>🎥 Watch How It Works</h2>
+    <p class="center">Here’s a quick look at how Career Compass transforms uncertainty into clarity.</p>
+    <!-- Paste your recorded sales pitch video link below -->
+    <iframe src="https://www.youtube.com/embed/el5y4XaCbBo" title="Career Compass Sales Pitch"></iframe>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to Take Control of Your Future?</h2>
+    <p>Join thousands of learners already shaping their careers with Career Compass.</p>
+    <a href="#">Get Started Now</a>
+  </section>
+
+  <footer>
+    <p>📧 careercompass@gmail.com | 📱 +91 98765 43210</p>
+    <p>Follow us on <a href="#">Instagram</a> | <a href="#">LinkedIn</a> | <a href="#">Twitter</a></p>
+    <p>© 2025 Career Compass. All rights reserved.</p>
+  </footer>
+</body>
+</html>
